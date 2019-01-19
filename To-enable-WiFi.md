@@ -1,0 +1,4 @@
+- SSH into the raspberry pie
+- Run the code 
+- sudo nano /etc/modoprobe.d raspi-blacklist.conf
+- Delete everything inside of it
