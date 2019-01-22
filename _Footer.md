@@ -1,1 +1,1 @@
-[Raspberry Pii](https://github.com/team467/Robot2019-Competition/wiki/Raspberry-Pi)
+[Raspberry Pi](https://github.com/team467/Robot2019-Competition/wiki/Raspberry-Pi)
