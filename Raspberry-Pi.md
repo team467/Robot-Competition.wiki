@@ -1,4 +1,5 @@
-- Flash sd card with latest FRC image
+-<>
+Flash sd card with latest FRC image
 - After, look into the boot drive and create a file that’s just called SSH
 - Then, you plug the raspberry pie back in
 - Then you want to SSH the RASPBERRY Pi
