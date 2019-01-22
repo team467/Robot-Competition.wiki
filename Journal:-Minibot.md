@@ -7,4 +7,4 @@ The code appeared to basically work, albeit with the above problems, but much mo
 Adis16448 problem was fixed(By completely changing the class) so the minibot can now see the adis. 
 Minibot controls were fixed, and robot now drives at a blazing full speed.
 The Gyro turn was continuously turning and setSetPoint(); seems to change the velocity
-Next time: we need to fixnthe setsetpoint(); and see if the talon can take an external pid source
+Next time: we need to fix the setsetpoint(); and see if the talon can take an external pid source
