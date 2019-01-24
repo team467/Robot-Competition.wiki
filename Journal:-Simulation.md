@@ -1,1 +1,1 @@
-We wrote a replay class for the replay file. We have attempted to add it to the simulator. We are currently working out coordinates. We learned the importance of thorough logging.
+**Janurary 23rd, 2019 **We wrote a replay class for the replay file. We have attempted to add it to the simulator. We are currently working out coordinates. We learned the importance of thorough logging.
