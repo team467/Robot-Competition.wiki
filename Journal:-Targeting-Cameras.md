@@ -16,7 +16,7 @@ Worked on:
 * Got the formula for the angle through the data that was collected on the 21st.
 
 # Friday, January 25, 2019
-*Formula for angle detection calibrated
-*Made adjustment to camera positioning for optimal results
-*Uploaded vision program to mini-robot
-*Began sending data to network tables
+* Formula for angle detection calibrated
+* Made adjustment to camera positioning for optimal results
+* Uploaded vision program to mini-robot
+* Began sending data to network tables
