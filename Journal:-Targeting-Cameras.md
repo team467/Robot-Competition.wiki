@@ -20,3 +20,9 @@ Worked on:
 * Made adjustment to camera positioning for optimal results
 * Uploaded vision program to mini-robot
 * Began sending data to network tables
+
+# Saturday, February 2, 2019
+* Switched to Microsoft Webcams instead of PixyCam for camera usage efficiency, thus we also switched to using the GRIP vision system
+* Successfully built GRIP pipeline to detect retroreflective tape 
+* Determined angles correctly
+* Uploaded new data to network tables
