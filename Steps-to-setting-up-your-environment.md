@@ -7,6 +7,7 @@
 * WPI lib
 * Live share extension pack
 * Check style for Java
+
 ![Search here](https://imgur.com/a/t7b3vfQ)
 
 4. Download GitHub Desktop: https://git-scm.com/downloads
